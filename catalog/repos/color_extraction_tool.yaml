@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: color_extraction_tool
+  description: "Finds the dominant colors of an image from the command line, Python or a web app."
+  tags: [python, image-processing, cli, license-mit]
+  annotations:
+    github.com/project-slug: muratcanozdemir/color_extraction_tool
+spec:
+  type: tool
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental

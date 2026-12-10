@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: assay
+  description: "Leak-gated evaluation harness for biological sequence and perturbation models."
+  tags: [python, evaluation, bioinformatics]
+  annotations:
+    github.com/project-slug: muratcanozdemir/assay
+spec:
+  type: research
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental

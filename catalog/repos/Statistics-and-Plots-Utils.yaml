@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: Statistics-and-Plots-Utils
+  description: "Multivariate statistics and plotting code from doctoral work."
+  tags: [matlab, statistics, license-agpl-3]
+  annotations:
+    github.com/project-slug: muratcanozdemir/Statistics-and-Plots-Utils
+spec:
+  type: library
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental

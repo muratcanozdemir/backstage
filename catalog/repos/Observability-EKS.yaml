@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: Observability-EKS
+  description: "Terraform for an EKS observability stack with Prometheus, Loki and Grafana."
+  tags: [hcl, terraform, eks, observability]
+  annotations:
+    github.com/project-slug: muratcanozdemir/Observability-EKS
+spec:
+  type: infrastructure
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental

@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: mlops-demo
+  description: "Local closed-loop MLOps: DVC and Nextflow pipeline, MLflow registry and Grafana."
+  tags: [python, nextflow, mlops, dvc, mlflow, license-mit]
+  annotations:
+    github.com/project-slug: muratcanozdemir/mlops-demo
+spec:
+  type: service
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental

@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: chess-endgames
+  description: "Classifies strong players' endgames and compares results with Syzygy tablebases."
+  tags: [rust, wasm, chess, license-gpl-3]
+  annotations:
+    github.com/project-slug: muratcanozdemir/chess-endgames
+  links:
+    - url: https://muratcanozdemir.github.io/chess-endgames/
+      title: Website
+      icon: web
+spec:
+  type: research
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental

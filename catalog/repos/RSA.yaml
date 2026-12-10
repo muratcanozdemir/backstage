@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: RSA
+  description: "Educational RSA implementation in Rust. Not for real use."
+  tags: [rust, cryptography, education, license-agpl-3]
+  annotations:
+    github.com/project-slug: muratcanozdemir/RSA
+spec:
+  type: library
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental
