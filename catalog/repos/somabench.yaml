@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: somabench
+  description: "Tumour-normal somatic variant calling pipeline and benchmark. Research use only."
+  tags: [nextflow, bioinformatics, variant-calling, license-mit]
+  annotations:
+    github.com/project-slug: muratcanozdemir/somabench
+spec:
+  type: research
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental

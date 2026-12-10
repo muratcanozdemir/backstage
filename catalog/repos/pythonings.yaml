@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: pythonings
+  description: "Rustlings-style exercises for advanced Python."
+  tags: [python, education, exercises, license-mit]
+  annotations:
+    github.com/project-slug: muratcanozdemir/pythonings
+  links:
+    - url: https://muratcanozdemir.github.io/pythonings/
+      title: Website
+      icon: web
+spec:
+  type: tool
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental

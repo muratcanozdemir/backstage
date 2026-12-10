@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: fastmcp-github
+  description: "MCP server that performs GitHub actions for Azure AD-authenticated users."
+  tags: [python, fastmcp, github]
+  annotations:
+    github.com/project-slug: muratcanozdemir/fastmcp-github
+spec:
+  type: service
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental

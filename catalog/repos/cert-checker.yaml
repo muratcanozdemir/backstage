@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: cert-checker
+  description: "Reports whether TLS hosts are affected by Chrome's planned distrust of ECDSA P-256 CA keys."
+  tags: [go, tls, security]
+  annotations:
+    github.com/project-slug: muratcanozdemir/cert-checker
+  links:
+    - url: https://muratcanozdemir.github.io/cert-checker/
+      title: Website
+      icon: web
+spec:
+  type: tool
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental

@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: nf-doctor
+  description: "Checks a Slurm site before a Nextflow run and explains failures after one."
+  tags: [go, nextflow, slurm, hpc, license-mit]
+  annotations:
+    github.com/project-slug: muratcanozdemir/nf-doctor
+  links:
+    - url: https://muratcanozdemir.github.io/nf-doctor/
+      title: Website
+      icon: web
+spec:
+  type: tool
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental

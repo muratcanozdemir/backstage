@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: Visual-Processing-Library
+  description: "Repaired, compiling build of a decompiled Java library, used as a behavioural reference."
+  tags: [java, python, rust, license-mit]
+  annotations:
+    github.com/project-slug: muratcanozdemir/Visual-Processing-Library
+spec:
+  type: library
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental

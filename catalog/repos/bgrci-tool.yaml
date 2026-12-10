@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: bgrci-tool
+  description: "In-browser filling aid for the German BG RCI commuting-accident questionnaire."
+  tags: [javascript, html, forms]
+  annotations:
+    github.com/project-slug: muratcanozdemir/bgrci-tool
+  links:
+    - url: https://muratcanozdemir.github.io/bgrci-tool/
+      title: Website
+      icon: web
+spec:
+  type: website
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental

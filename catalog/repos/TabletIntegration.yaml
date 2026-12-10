@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: TabletIntegration
+  description: "Rust library for the data-integrity core of tablet sample recording."
+  tags: [rust, tablet, license-mit]
+  annotations:
+    github.com/project-slug: muratcanozdemir/TabletIntegration
+spec:
+  type: library
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental

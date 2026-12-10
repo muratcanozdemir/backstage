@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: Python-Data-Science
+  description: "Machine-learning projects published as a Jupyter Book."
+  tags: [python, jupyter, machine-learning, license-gpl-3]
+  annotations:
+    github.com/project-slug: muratcanozdemir/Python-Data-Science
+  links:
+    - url: https://muratcanozdemir.github.io/Python-Data-Science/
+      title: Website
+      icon: web
+spec:
+  type: documentation
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental

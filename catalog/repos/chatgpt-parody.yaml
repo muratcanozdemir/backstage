@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: chatgpt-parody
+  description: "An ELIZA-style parody of a chatbot."
+  tags: [python, javascript, chatbot]
+  annotations:
+    github.com/project-slug: muratcanozdemir/chatgpt-parody
+spec:
+  type: website
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental

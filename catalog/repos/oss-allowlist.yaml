@@ -1,0 +1,12 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: oss-allowlist
+  description: "Pull-request pipeline that verifies, scans and admits packages to an internal mirror."
+  tags: [python, supply-chain, sbom, license-mit]
+  annotations:
+    github.com/project-slug: muratcanozdemir/oss-allowlist
+spec:
+  type: tool
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental

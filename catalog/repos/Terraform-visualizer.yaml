@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: Terraform-visualizer
+  description: "Browser-based viewer for Terraform state, state diffs and plans."
+  tags: [python, javascript, terraform]
+  annotations:
+    github.com/project-slug: muratcanozdemir/Terraform-visualizer
+  links:
+    - url: https://muratcanozdemir.github.io/Terraform-visualizer/
+      title: Website
+      icon: web
+spec:
+  type: tool
+  owner: user:default/muratcanozdemir
+  lifecycle: experimental
